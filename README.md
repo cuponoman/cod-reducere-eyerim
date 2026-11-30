@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Cuvinte cheie: [cupon Eyerim](https://cuponoman.ro/magazin/eyerim), [cod promotional Eyerim](https://cuponoman.ro/magazin/eyerim), [cod reducere Eyerim](https://cuponoman.ro/magazin/eyerim), [voucher Eyerim](https://cuponoman.ro/magazin/eyerim) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/eyerim](https://cuponoman.ro/magazin/eyerim)...
